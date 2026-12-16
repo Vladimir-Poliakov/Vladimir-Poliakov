@@ -64,4 +64,4 @@ I focus on understanding how systems work, not on memorizing commands.
 
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/vladimir-poliakov-devops) · vladimirrpolyakov@gmail.com
+[LinkedIn](https://www.linkedin.com/in/vladimir-poliakov-devops) · vladimirrpolyakovv@gmail.com
