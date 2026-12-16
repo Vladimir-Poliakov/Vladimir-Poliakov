@@ -24,15 +24,33 @@ Now I build Python tools and automation and work hands-on with Linux, containers
 
 ### 🚀 Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [github-api-testing](https://github.com/Vladimir-Poliakov/github-api-testing) | GitHub Pull Requests API client with mocked unit tests for responses, params, headers and Bearer auth | Python, requests, unittest, GitHub Actions |
-| [python-archive-cleaner](https://github.com/Vladimir-Poliakov/python-archive-cleaner) | Extracts ZIP archives, validates Python packages, removes invalid ones and rebuilds the archive | Python, zipfile, logging, flake8, tox |
-| [flask-docker-app](https://github.com/Vladimir-Poliakov/flask-docker-app) | Flask REST app packaged and run with Docker Compose | Python, Flask, Docker |
-| [terraform-docker](https://github.com/Vladimir-Poliakov/terraform-docker) | Docker images and containers managed declaratively with Terraform | Terraform, Docker |
-| [k8s-nginx-deployment](https://github.com/Vladimir-Poliakov/k8s-nginx-deployment) | Nginx Deployment with replicas, labels and selectors | Kubernetes |
-| [linux-router-lab](https://github.com/Vladimir-Poliakov/linux-router-lab) | Linux VM as a NAT router: static IPs, IP forwarding, iptables | Linux, VirtualBox |
-| [bash-file-transfer-cli](https://github.com/Vladimir-Poliakov/bash-file-transfer-cli) | CLI for file upload/download with flags, validation and error handling | Bash, curl |
+**Python API Testing & GitHub API Integration**
+Python client for the GitHub Pull Requests REST API with mocked unit tests for responses, request parameters, HTTP headers and Bearer-token authentication. Secrets are loaded from environment variables; tests run in GitHub Actions.
+`Python` `requests` `unittest` `unittest.mock` `GitHub Actions`
+
+**Python Archive Cleaner**
+Utility that extracts ZIP archives, recursively scans directories, validates Python package structure, removes invalid packages and rebuilds the archive. Code quality checked with flake8 and tox.
+`Python` `zipfile` `logging` `flake8` `tox`
+
+**Flask Application Containerization**
+Flask REST application packaged with Docker and run with Docker Compose; validated communication between containers.
+`Python` `Flask` `Docker` `Docker Compose`
+
+**Terraform + Docker**
+Infrastructure as Code practice: Docker images and containers managed declaratively with Terraform, including port mapping.
+`Terraform` `Docker`
+
+**Kubernetes Nginx Deployment**
+Nginx Deployment configured with replicas, labels, selectors and container ports.
+`Kubernetes` `Nginx`
+
+**Linux Network Router Lab**
+Linux VM configured as a NAT router between virtual networks: static IPs, routing, IP forwarding, iptables rules and network troubleshooting.
+`Linux` `iptables` `VirtualBox`
+
+**Bash File Transfer CLI**
+Command-line tool for file upload and download with flags, help and version commands, input validation and error handling.
+`Bash` `curl`
 
 ---
 
