@@ -1,151 +1,32 @@
-# Vladimir Poliakov
+Hi, I'm Vladimir Poliakov 👋
+Junior Python & DevOps Engineer · Novi Sad, Serbia
 
-## Junior DevOps / Cloud Engineer
+I moved into IT from engineering systems, where I worked on system modeling and data analysis. Now I build Python tools and automation and work hands-on with Linux, containers and CI/CD.
 
-I am a Junior DevOps / Cloud Engineer focused on Linux, automation, containers, networking and infrastructure technologies.
-
-I develop practical projects as part of my Cloud & DevOps training and personal learning, focusing on hands-on implementation, troubleshooting and automation.
-
-### 🛠️ Technologies
-
-- Linux
-- Bash
-- Python
-- Git / GitHub
-- Docker / Docker Compose
-- Kubernetes
-- Terraform
-- GitHub Actions
-- REST APIs
-- Nginx
-- systemd
-- Networking
-- iptables
-- SSH
-
-### 🚀 Projects
-
-#### Python API Testing & GitHub API Integration
-
-Python project demonstrating REST API integration with the GitHub Pull Requests API.
-
-Technologies:
-
-- Python
-- Requests
-- unittest
-- unittest.mock
-- REST API
-- JSON
-- environment variables
-- GitHub Actions
-
-The project includes mocked API requests and automated tests for API responses, request parameters, HTTP headers and Bearer token authentication.
-
-#### Flask Application Containerization
-
-A Flask application packaged and run using Docker and Docker Compose.
-
-Technologies:
-
-- Python
-- Flask
-- Docker
-- Docker Compose
-- REST API
-
-#### Python Archive Cleaner
-
-Python automation utility for ZIP archive processing and filesystem cleanup.
-
-The project demonstrates:
-
-- ZIP archive extraction
-- recursive filesystem processing
-- validation of Python package directories
-- file and directory management
-- logging
-- archive rebuilding
-
-#### Bash File Transfer CLI Tool
-
-Bash command-line tool for uploading and downloading files using curl.
-
-Features:
-
-- file upload
-- file download
-- command-line flags
-- help and version commands
-- input validation
-- error handling
-
-#### Linux Network Router Lab
-
-Linux networking lab using VirtualBox.
-
-The project demonstrates:
-
-- static IP configuration
-- routing
-- IP forwarding
-- NAT
-- iptables
-- network troubleshooting
-
-#### Terraform + Docker
-
-Infrastructure as Code practice using Terraform and the Docker provider.
-
-The project demonstrates:
-
-- Terraform provider configuration
-- Docker image management
-- Docker container creation
-- port mapping
-- declarative infrastructure
-
-#### Kubernetes
-
-Kubernetes practice using an Nginx deployment.
-
-The project demonstrates:
-
-- Deployments
-- replicas
-- labels
-- selectors
-- container configuration
-- container ports
-
-### 🔧 DevOps Practice
-
-My learning repository contains practical exercises covering:
-
-- Linux administration
-- networking
-- Bash automation
-- Python automation
-- Docker
-- Nginx
-- Kubernetes
-- Terraform
-- systemd
-- SSH
-- troubleshooting
-- CI/CD
-- GitHub Actions
-
-### 📚 Learning Approach
-
-My approach is practical:
+🎓 Completed EPAM Cloud & DevOps Fundamentals, currently in EPAM Python Fundamentals
+🔍 Open to Junior Python / DevOps roles (remote or hybrid)
+🛠️ Tech stack
+Area	Tools
+Python	requests, Flask, unittest / unittest.mock, logging, flake8, tox
+Data	PostgreSQL, SQL (GROUP BY, aggregations), JSON
+DevOps	Docker, Docker Compose, Kubernetes (basics), Terraform, GitHub Actions
+Linux & networking	Bash, systemd, cron, Nginx, iptables, NAT, DNS, SSH
+Version control	Git, GitHub, GitLab
+🚀 Projects
+Project	What it does	Stack
+github-api-testing	GitHub Pull Requests API client with mocked unit tests for responses, params, headers and Bearer auth	Python, requests, unittest, GitHub Actions
+python-archive-cleaner	Extracts ZIP archives, validates Python packages, removes invalid ones and rebuilds the archive	Python, zipfile, logging, flake8, tox
+flask-docker-app	Flask REST app packaged and run with Docker Compose	Python, Flask, Docker
+terraform-docker	Docker images and containers managed declaratively with Terraform	Terraform, Docker
+k8s-nginx-deployment	Nginx Deployment with replicas, labels and selectors	Kubernetes
+linux-router-lab	Linux VM as a NAT router: static IPs, IP forwarding, iptables	Linux, VirtualBox
+bash-file-transfer-cli	CLI for file upload/download with flags, validation and error handling	Bash, curl
+📚 How I learn
 
 Learn → Build → Test → Troubleshoot → Fix → Verify → Document
 
-I focus on understanding how systems work and developing the ability to troubleshoot problems rather than only memorizing commands.
+I focus on understanding how systems work, not on memorizing commands.
 
-### 📫 Contact
+📫 Contact
 
-- GitHub: https://github.com/Vladimir-Poliakov
-- LinkedIn: https://www.linkedin.com/in/vladimir-poliakov-devops
-- Location: Novi Sad, Serbia
+LinkedIn · vladimirrpolyakov@gmail.com
