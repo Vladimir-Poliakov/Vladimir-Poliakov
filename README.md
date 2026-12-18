@@ -24,6 +24,9 @@ Now I build Python tools and automation and work hands-on with Linux, containers
 
 ### 🚀 Projects
 
+
+📂 All project code: [linux-learning](https://github.com/Vladimir-Poliakov/linux-learning) · Monitoring stack: [git-practice](https://github.com/Vladimir-Poliakov/git-practice)
+
 **Python API Testing & GitHub API Integration**
 Python client for the GitHub Pull Requests REST API with mocked unit tests for responses, request parameters, HTTP headers and Bearer-token authentication. Secrets are loaded from environment variables; tests run in GitHub Actions.
 `Python` `requests` `unittest` `unittest.mock` `GitHub Actions`
@@ -31,6 +34,10 @@ Python client for the GitHub Pull Requests REST API with mocked unit tests for r
 **Python Archive Cleaner**
 Utility that extracts ZIP archives, recursively scans directories, validates Python package structure, removes invalid packages and rebuilds the archive. Code quality checked with flake8 and tox.
 `Python` `zipfile` `logging` `flake8` `tox`
+
+**Server & Service Monitoring**
+Prometheus, Node Exporter and Grafana stack in Docker Compose for server metrics, plus a Python and Bash health check that pings hosts, checks HTTP services and raises an alert on failure.
+`Prometheus` `Grafana` `Docker Compose` `Python` `Bash`
 
 **Flask Application Containerization**
 Flask REST application packaged with Docker and run with Docker Compose; validated communication between containers.
